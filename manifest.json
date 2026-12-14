@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "LimpiaReposts",
+  "version": "0.1.0",
+  "description": "Quita tus reposts de TikTok en lotes de 100 con pausas de 3 minutos y retardo aleatorio. Sin límites ni pagos.",
+  "host_permissions": ["https://www.tiktok.com/*"],
+  "action": { "default_popup": "popup.html", "default_title": "LimpiaReposts" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.tiktok.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
